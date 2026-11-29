@@ -93,3 +93,7 @@ make evaluate                                              # grade saved assista
 ## Reference
 
 Kapoor, S. & Narayanan, A. (2023). Leakage and the reproducibility crisis in machine-learning-based science. *Patterns*, 4(9), 100804. https://doi.org/10.1016/j.patter.2023.100804
+
+## License
+
+MIT. See [LICENSE](LICENSE).
